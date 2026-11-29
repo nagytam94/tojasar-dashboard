@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T09:00:33+02:00",
+  "generated_at": "2026-11-29T09:00:37+02:00",
   "schema_version": "0.5",
   "freshness": {
-    "as_of": "2026-11-28",
+    "as_of": "2026-11-29",
     "fallback_stale_after_days": 21,
     "series_total": 50,
     "series_stale": [],
@@ -494,7 +494,7 @@
             }
           ],
           "updated_through": "2026-11-25",
-          "days_since_update": 3,
+          "days_since_update": 4,
           "stale_after_days": 15
         },
         {
@@ -975,7 +975,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         }
       ]
@@ -1469,7 +1469,7 @@
             }
           ],
           "updated_through": "2026-11-27",
-          "days_since_update": 1,
+          "days_since_update": 2,
           "stale_after_days": 14
         },
         {
@@ -1950,7 +1950,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -2431,7 +2431,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -2912,7 +2912,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         }
       ]
@@ -3400,7 +3400,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -3881,7 +3881,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -4362,7 +4362,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -4843,7 +4843,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -5324,7 +5324,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -5805,7 +5805,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -6286,7 +6286,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -6767,7 +6767,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -7248,7 +7248,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -7729,7 +7729,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -8210,7 +8210,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -8691,7 +8691,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -9172,7 +9172,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -9653,7 +9653,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 14
         },
         {
@@ -10128,7 +10128,7 @@
             }
           ],
           "updated_through": "2026-11-17",
-          "days_since_update": 11,
+          "days_since_update": 12,
           "stale_after_days": 15
         },
         {
@@ -10603,7 +10603,7 @@
             }
           ],
           "updated_through": "2026-11-17",
-          "days_since_update": 11,
+          "days_since_update": 12,
           "stale_after_days": 15
         },
         {
@@ -11078,7 +11078,7 @@
             }
           ],
           "updated_through": "2026-11-17",
-          "days_since_update": 11,
+          "days_since_update": 12,
           "stale_after_days": 15
         },
         {
@@ -11553,7 +11553,7 @@
             }
           ],
           "updated_through": "2026-11-17",
-          "days_since_update": 11,
+          "days_since_update": 12,
           "stale_after_days": 15
         },
         {
@@ -12028,7 +12028,7 @@
             }
           ],
           "updated_through": "2026-11-17",
-          "days_since_update": 11,
+          "days_since_update": 12,
           "stale_after_days": 15
         },
         {
@@ -12503,7 +12503,7 @@
             }
           ],
           "updated_through": "2026-11-17",
-          "days_since_update": 11,
+          "days_since_update": 12,
           "stale_after_days": 15
         },
         {
@@ -12978,7 +12978,7 @@
             }
           ],
           "updated_through": "2026-11-17",
-          "days_since_update": 11,
+          "days_since_update": 12,
           "stale_after_days": 15
         },
         {
@@ -13453,7 +13453,7 @@
             }
           ],
           "updated_through": "2026-11-17",
-          "days_since_update": 11,
+          "days_since_update": 12,
           "stale_after_days": 15
         },
         {
@@ -13928,7 +13928,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 15
         },
         {
@@ -14403,7 +14403,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 15
         },
         {
@@ -14878,7 +14878,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 15
         },
         {
@@ -15353,7 +15353,7 @@
             }
           ],
           "updated_through": "2026-11-26",
-          "days_since_update": 2,
+          "days_since_update": 3,
           "stale_after_days": 15
         },
         {
@@ -15834,7 +15834,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -16315,7 +16315,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -16796,7 +16796,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -17277,7 +17277,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -17758,7 +17758,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -18239,7 +18239,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -18720,7 +18720,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -19201,7 +19201,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -19682,7 +19682,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -20163,7 +20163,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -20644,7 +20644,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -21125,7 +21125,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -21606,7 +21606,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -22087,7 +22087,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -22568,7 +22568,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         },
         {
@@ -23049,7 +23049,7 @@
             }
           ],
           "updated_through": "2026-11-20",
-          "days_since_update": 8,
+          "days_since_update": 9,
           "stale_after_days": 14
         }
       ]
@@ -23381,7 +23381,7 @@
             }
           ],
           "updated_through": "2026-11-23",
-          "days_since_update": 5,
+          "days_since_update": 6,
           "stale_after_days": 14
         }
       ]
@@ -23863,7 +23863,7 @@
             }
           ],
           "updated_through": "2026-11-16",
-          "days_since_update": 12,
+          "days_since_update": 13,
           "stale_after_days": 14
         }
       ]
