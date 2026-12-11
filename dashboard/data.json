@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T09:00:42+02:00",
+  "generated_at": "2026-12-11T09:00:28+02:00",
   "schema_version": "0.5",
   "freshness": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-11",
     "fallback_stale_after_days": 21,
     "series_total": 50,
     "series_stale": [],
@@ -190,7 +190,7 @@
               "week": "2025-W50",
               "date": "2025-12-10",
               "price": 0.26,
-              "change": 0.0
+              "change": null
             },
             {
               "week": "2025-W51",
@@ -496,11 +496,17 @@
               "week": "2026-W49",
               "date": "2026-12-02",
               "price": 0.22,
+              "change": 0.0
+            },
+            {
+              "week": "2026-W50",
+              "date": "2026-12-09",
+              "price": 0.22,
               "change": null
             }
           ],
-          "updated_through": "2026-12-02",
-          "days_since_update": 7,
+          "updated_through": "2026-12-09",
+          "days_since_update": 2,
           "stale_after_days": 15
         },
         {
@@ -987,7 +993,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         }
       ]
@@ -1487,7 +1493,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -1974,7 +1980,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -2467,7 +2473,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -2960,7 +2966,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         }
       ]
@@ -3454,7 +3460,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -3941,7 +3947,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -4428,7 +4434,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -4915,7 +4921,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -5402,7 +5408,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -5889,7 +5895,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -6376,7 +6382,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -6863,7 +6869,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -7350,7 +7356,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -7837,7 +7843,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -8324,7 +8330,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -8811,7 +8817,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -9298,7 +9304,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -9785,7 +9791,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 14
         },
         {
@@ -10278,7 +10284,7 @@
             }
           ],
           "updated_through": "2026-12-08",
-          "days_since_update": 1,
+          "days_since_update": 3,
           "stale_after_days": 15
         },
         {
@@ -10771,7 +10777,7 @@
             }
           ],
           "updated_through": "2026-12-08",
-          "days_since_update": 1,
+          "days_since_update": 3,
           "stale_after_days": 15
         },
         {
@@ -11264,7 +11270,7 @@
             }
           ],
           "updated_through": "2026-12-08",
-          "days_since_update": 1,
+          "days_since_update": 3,
           "stale_after_days": 15
         },
         {
@@ -11757,7 +11763,7 @@
             }
           ],
           "updated_through": "2026-12-08",
-          "days_since_update": 1,
+          "days_since_update": 3,
           "stale_after_days": 15
         },
         {
@@ -12250,7 +12256,7 @@
             }
           ],
           "updated_through": "2026-12-08",
-          "days_since_update": 1,
+          "days_since_update": 3,
           "stale_after_days": 15
         },
         {
@@ -12743,7 +12749,7 @@
             }
           ],
           "updated_through": "2026-12-08",
-          "days_since_update": 1,
+          "days_since_update": 3,
           "stale_after_days": 15
         },
         {
@@ -13236,7 +13242,7 @@
             }
           ],
           "updated_through": "2026-12-08",
-          "days_since_update": 1,
+          "days_since_update": 3,
           "stale_after_days": 15
         },
         {
@@ -13729,7 +13735,7 @@
             }
           ],
           "updated_through": "2026-12-08",
-          "days_since_update": 1,
+          "days_since_update": 3,
           "stale_after_days": 15
         },
         {
@@ -14210,7 +14216,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 15
         },
         {
@@ -14691,7 +14697,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 15
         },
         {
@@ -15172,7 +15178,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 15
         },
         {
@@ -15653,7 +15659,7 @@
             }
           ],
           "updated_through": "2026-12-03",
-          "days_since_update": 6,
+          "days_since_update": 8,
           "stale_after_days": 15
         },
         {
@@ -16146,7 +16152,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -16639,7 +16645,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -17132,7 +17138,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -17625,7 +17631,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -18118,7 +18124,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -18611,7 +18617,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -19104,7 +19110,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -19597,7 +19603,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -20090,7 +20096,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -20583,7 +20589,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -21076,7 +21082,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -21569,7 +21575,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -22062,7 +22068,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -22555,7 +22561,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -23048,7 +23054,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         },
         {
@@ -23541,7 +23547,7 @@
             }
           ],
           "updated_through": "2026-12-04",
-          "days_since_update": 5,
+          "days_since_update": 7,
           "stale_after_days": 14
         }
       ]
@@ -23897,7 +23903,7 @@
             }
           ],
           "updated_through": "2026-12-07",
-          "days_since_update": 2,
+          "days_since_update": 4,
           "stale_after_days": 14
         }
       ]
@@ -24382,10 +24388,16 @@
               "date": "2026-11-23",
               "price": 282.78,
               "change": 3.29
+            },
+            {
+              "week": "2026-W49",
+              "date": "2026-11-30",
+              "price": 284.64,
+              "change": 1.86
             }
           ],
-          "updated_through": "2026-11-23",
-          "days_since_update": 16,
+          "updated_through": "2026-11-30",
+          "days_since_update": 11,
           "stale_after_days": 14
         }
       ]
