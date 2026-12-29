@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T09:02:35+02:00",
+  "generated_at": "2026-12-29T09:01:03+02:00",
   "schema_version": "0.5",
   "freshness": {
-    "as_of": "2026-12-28",
+    "as_of": "2026-12-29",
     "fallback_stale_after_days": 21,
     "series_total": 50,
     "series_stale": [],
@@ -518,7 +518,7 @@
             }
           ],
           "updated_through": "2026-12-23",
-          "days_since_update": 5,
+          "days_since_update": 6,
           "stale_after_days": 15
         },
         {
@@ -1023,7 +1023,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         }
       ]
@@ -1231,7 +1231,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 2.333,
-              "change": -0.17
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -1532,11 +1532,17 @@
               "date": "2026-12-18",
               "price": 1.17,
               "change": -0.04
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 1.138,
+              "change": -0.03
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "rungis_paris_industrie",
@@ -1724,7 +1730,7 @@
               "week": "2025-W52",
               "date": "2025-12-26",
               "price": 2.3,
-              "change": -0.05
+              "change": null
             },
             {
               "week": "2026-W01",
@@ -2028,13 +2034,19 @@
             },
             {
               "week": "2026-W51",
-              "date": "2026-12-17",
+              "date": "2026-12-18",
               "price": 1.185,
-              "change": -0.12
+              "change": -0.115
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-24",
+              "price": 1.115,
+              "change": -0.07
             }
           ],
-          "updated_through": "2026-12-17",
-          "days_since_update": 11,
+          "updated_through": "2026-12-24",
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -2235,7 +2247,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 2.45,
-              "change": -0.18
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -2536,11 +2548,17 @@
               "date": "2026-12-18",
               "price": 1.18,
               "change": -0.02
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 1.17,
+              "change": -0.01
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_verarbeitung_boden",
@@ -2740,7 +2758,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 2.82,
-              "change": -0.1
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -3041,11 +3059,17 @@
               "date": "2026-12-18",
               "price": 1.32,
               "change": -0.06
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 1.3,
+              "change": -0.02
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         }
       ]
     },
@@ -3556,7 +3580,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -4061,7 +4085,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -4566,7 +4590,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -5071,7 +5095,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -5576,7 +5600,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -6081,7 +6105,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -6586,7 +6610,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -7091,7 +7115,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -7596,7 +7620,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -8101,7 +8125,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -8606,7 +8630,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -9111,7 +9135,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -9616,7 +9640,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -10121,7 +10145,7 @@
             }
           ],
           "updated_through": "2026-12-24",
-          "days_since_update": 4,
+          "days_since_update": 5,
           "stale_after_days": 14
         },
         {
@@ -10626,7 +10650,7 @@
             }
           ],
           "updated_through": "2026-12-22",
-          "days_since_update": 6,
+          "days_since_update": 7,
           "stale_after_days": 15
         },
         {
@@ -11131,7 +11155,7 @@
             }
           ],
           "updated_through": "2026-12-22",
-          "days_since_update": 6,
+          "days_since_update": 7,
           "stale_after_days": 15
         },
         {
@@ -11636,7 +11660,7 @@
             }
           ],
           "updated_through": "2026-12-22",
-          "days_since_update": 6,
+          "days_since_update": 7,
           "stale_after_days": 15
         },
         {
@@ -12141,7 +12165,7 @@
             }
           ],
           "updated_through": "2026-12-22",
-          "days_since_update": 6,
+          "days_since_update": 7,
           "stale_after_days": 15
         },
         {
@@ -12646,7 +12670,7 @@
             }
           ],
           "updated_through": "2026-12-22",
-          "days_since_update": 6,
+          "days_since_update": 7,
           "stale_after_days": 15
         },
         {
@@ -13151,7 +13175,7 @@
             }
           ],
           "updated_through": "2026-12-22",
-          "days_since_update": 6,
+          "days_since_update": 7,
           "stale_after_days": 15
         },
         {
@@ -13656,7 +13680,7 @@
             }
           ],
           "updated_through": "2026-12-22",
-          "days_since_update": 6,
+          "days_since_update": 7,
           "stale_after_days": 15
         },
         {
@@ -14161,7 +14185,7 @@
             }
           ],
           "updated_through": "2026-12-22",
-          "days_since_update": 6,
+          "days_since_update": 7,
           "stale_after_days": 15
         },
         {
@@ -14350,7 +14374,7 @@
               "week": "2025-W52",
               "date": "2025-12-27",
               "price": 18.0,
-              "change": 0.0
+              "change": null
             },
             {
               "week": "2026-W01",
@@ -14651,10 +14675,16 @@
               "date": "2026-12-17",
               "price": 14.4,
               "change": -0.3
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-24",
+              "price": 14.0,
+              "change": -0.4
             }
           ],
-          "updated_through": "2026-12-17",
-          "days_since_update": 11,
+          "updated_through": "2026-12-24",
+          "days_since_update": 5,
           "stale_after_days": 15
         },
         {
@@ -14843,7 +14873,7 @@
               "week": "2025-W52",
               "date": "2025-12-27",
               "price": 17.5,
-              "change": 0.0
+              "change": null
             },
             {
               "week": "2026-W01",
@@ -15144,10 +15174,16 @@
               "date": "2026-12-17",
               "price": 13.55,
               "change": -0.5
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-24",
+              "price": 12.85,
+              "change": -0.7
             }
           ],
-          "updated_through": "2026-12-17",
-          "days_since_update": 11,
+          "updated_through": "2026-12-24",
+          "days_since_update": 5,
           "stale_after_days": 15
         },
         {
@@ -15336,7 +15372,7 @@
               "week": "2025-W52",
               "date": "2025-12-27",
               "price": 17.15,
-              "change": 0.0
+              "change": null
             },
             {
               "week": "2026-W01",
@@ -15637,10 +15673,16 @@
               "date": "2026-12-17",
               "price": 12.3,
               "change": -0.2
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-24",
+              "price": 12.1,
+              "change": -0.2
             }
           ],
-          "updated_through": "2026-12-17",
-          "days_since_update": 11,
+          "updated_through": "2026-12-24",
+          "days_since_update": 5,
           "stale_after_days": 15
         },
         {
@@ -15829,7 +15871,7 @@
               "week": "2025-W52",
               "date": "2025-12-27",
               "price": 18.3,
-              "change": 0.0
+              "change": null
             },
             {
               "week": "2026-W01",
@@ -16130,10 +16172,16 @@
               "date": "2026-12-17",
               "price": 15.5,
               "change": -0.3
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-24",
+              "price": 15.2,
+              "change": -0.3
             }
           ],
-          "updated_through": "2026-12-17",
-          "days_since_update": 11,
+          "updated_through": "2026-12-24",
+          "days_since_update": 5,
           "stale_after_days": 15
         },
         {
@@ -16334,7 +16382,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 20.08,
-              "change": -0.22
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -16634,12 +16682,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 15.5,
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 15.5,
               "change": null
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_boden__L__wit",
@@ -16839,7 +16893,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 19.3,
-              "change": -0.2
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -17139,12 +17193,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 15.0,
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 15.0,
               "change": null
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_boden__M__bruin",
@@ -17344,7 +17404,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 18.58,
-              "change": -0.22
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -17644,12 +17704,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 13.25,
-              "change": null
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 13.2,
+              "change": -0.05
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_boden__M__wit",
@@ -17849,7 +17915,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 18.45,
-              "change": -0.2
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -18149,12 +18215,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 12.8,
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 12.8,
               "change": null
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_boden__S__bruin",
@@ -18354,7 +18426,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 16.48,
-              "change": -0.22
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -18654,12 +18726,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 11.65,
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 11.65,
               "change": null
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_boden__S__wit",
@@ -18859,7 +18937,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 16.55,
-              "change": -0.2
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -19159,12 +19237,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 11.45,
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 11.45,
               "change": null
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_boden__XL__bruin",
@@ -19364,7 +19448,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 27.0,
-              "change": -0.1
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -19665,11 +19749,17 @@
               "date": "2026-12-18",
               "price": 28.5,
               "change": 0.02
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 28.5,
+              "change": null
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_boden__XL__wit",
@@ -19869,7 +19959,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 26.8,
-              "change": -0.2
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -20169,12 +20259,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 28.0,
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 28.0,
               "change": null
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_konv__L__bruin",
@@ -20374,7 +20470,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 18.82,
-              "change": -0.26
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -20674,12 +20770,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 12.75,
-              "change": null
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 12.63,
+              "change": -0.12
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_konv__L__wit",
@@ -20879,7 +20981,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 18.58,
-              "change": -0.27
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -21179,12 +21281,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 12.8,
-              "change": null
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 12.65,
+              "change": -0.15
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_konv__M__bruin",
@@ -21384,7 +21492,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 17.58,
-              "change": -0.27
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -21684,12 +21792,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 11.3,
-              "change": null
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 11.15,
+              "change": -0.15
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_konv__M__wit",
@@ -21889,7 +22003,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 17.53,
-              "change": -0.27
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -22189,12 +22303,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 11.35,
-              "change": null
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 11.18,
+              "change": -0.17
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_konv__S__bruin",
@@ -22394,7 +22514,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 15.39,
-              "change": -0.14
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -22694,12 +22814,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 9.5,
-              "change": null
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 9.25,
+              "change": -0.25
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_konv__S__wit",
@@ -22899,7 +23025,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 15.39,
-              "change": -0.14
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -23199,12 +23325,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 9.5,
-              "change": null
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 9.25,
+              "change": -0.25
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_konv__XL__bruin",
@@ -23404,7 +23536,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 26.49,
-              "change": 0.01
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -23704,12 +23836,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 22.5,
-              "change": null
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 22.25,
+              "change": -0.25
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         },
         {
           "key": "weser_ems_konv__XL__wit",
@@ -23909,7 +24047,7 @@
               "week": "2026-W01",
               "date": "2026-01-02",
               "price": 26.12,
-              "change": -0.11
+              "change": null
             },
             {
               "week": "2026-W02",
@@ -24209,12 +24347,18 @@
               "week": "2026-W51",
               "date": "2026-12-18",
               "price": 22.5,
-              "change": null
+              "change": 0.0
+            },
+            {
+              "week": "2026-W52",
+              "date": "2026-12-28",
+              "price": 22.25,
+              "change": -0.25
             }
           ],
-          "updated_through": "2026-12-18",
-          "days_since_update": 10,
-          "stale_after_days": 14
+          "updated_through": "2026-12-28",
+          "days_since_update": 1,
+          "stale_after_days": 17
         }
       ]
     },
@@ -24593,7 +24737,7 @@
             }
           ],
           "updated_through": "2026-12-21",
-          "days_since_update": 7,
+          "days_since_update": 8,
           "stale_after_days": 14
         }
       ]
@@ -25099,7 +25243,7 @@
             }
           ],
           "updated_through": "2026-12-14",
-          "days_since_update": 14,
+          "days_since_update": 15,
           "stale_after_days": 14
         }
       ]
