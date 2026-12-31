@@ -21,6 +21,15 @@
   .brand{color:var(--accent);display:inline-flex;align-items:center}
   .sub{color:var(--muted);font-size:12.5px;margin-top:5px}
   .sub b{color:var(--txt);font-weight:600}
+  .htop{display:flex;align-items:flex-start;gap:14px;flex-wrap:wrap}
+  .htop h1{flex:1 1 260px;flex-wrap:wrap}
+  .langs{display:flex;gap:4px;flex:none;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:3px}
+  .langs button{background:none;border:0;border-radius:8px;color:var(--muted);font:600 13px/1 inherit;font-family:inherit;
+    min-width:44px;min-height:38px;cursor:pointer;transition:.14s}
+  .langs button:hover{color:var(--txt)}
+  .langs button.active{background:var(--accent);color:#171717}
+  .langs button:focus-visible{outline:2px solid var(--txt);outline-offset:1px}
+  .orig{display:block;font-size:11px;color:var(--muted);font-weight:400;line-height:1.35}
   .tabs{display:flex;gap:8px;padding:14px 22px 0;flex-wrap:wrap}
   .tabs button{display:flex;align-items:center;gap:8px;background:var(--panel);color:var(--muted);
     border:1px solid var(--line);border-radius:11px;padding:10px 18px;font-size:14px;font-weight:600;
@@ -58,7 +67,7 @@
   #groups::-webkit-scrollbar-thumb{background:#3a3a3a;border-radius:8px}
   .grp .gh .caret{font-size:10px;color:var(--muted);transition:.12s;margin-left:4px}
   .chartbox{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 10px 6px}
-  .chart-head{display:flex;align-items:baseline;gap:10px;padding:2px 8px 10px}
+  .chart-head{display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap;padding:2px 8px 10px}
   .chart-head .t{font-weight:600}
   .chart-head .u{color:var(--accent);font-size:12px;border:1px solid var(--accent);border-radius:20px;padding:1px 9px}
   .chart-head .rng{color:var(--muted);font-size:12px;margin-left:auto}
@@ -74,7 +83,7 @@
   .tip .tw{color:var(--muted);margin-bottom:6px;font-size:11px}
   .tip .row{display:flex;align-items:center;gap:7px;margin:2px 0}
   .tip .row .sw{width:9px;height:9px;border-radius:2px;flex:none}
-  .tip .row .nm{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:180px}
+  .tip .row .nm{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:270px}
   .tip .row .vl{font-variant-numeric:tabular-nums;font-weight:600}
   .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:10px;margin-top:16px}
   .card{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
@@ -93,10 +102,15 @@
 </head>
 <body>
 <header>
-  <h1><span class="brand"><svg class="ic" style="width:26px;height:26px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg></span>Heti Tojásár <span class="dot">Dashboard</span></h1>
-  <div class="sub" id="sub">Betöltés…</div>
+  <div class="htop"><h1><span class="brand"><svg class="ic" style="width:26px;height:26px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg></span><span id="ttl">Heti tojásár</span> <span class="dot">Dashboard</span></h1>
+  <div class="langs" id="langs" role="group">
+    <button type="button" data-lang="hu" lang="hu" title="Magyar" aria-label="Magyar">HU</button>
+    <button type="button" data-lang="ro" lang="ro" title="Română" aria-label="Română">RO</button>
+    <button type="button" data-lang="en" lang="en" title="English" aria-label="English">EN</button>
+  </div></div>
+  <div class="sub" id="sub" data-t="loading">Betöltés…</div>
 </header>
-<div class="mockwarn" id="mockwarn"><svg class="ic" style="width:15px;height:15px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg> MOCK adat van betöltve — a valós scraper még nem írta felül a data.json-t.</div>
+<div class="mockwarn" id="mockwarn"><svg class="ic" style="width:15px;height:15px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg> <span data-t="mock"></span></div>
 
 <div class="mockwarn" id="freshwarn"></div>
 
@@ -106,27 +120,27 @@
 <div class="wrap">
   <aside class="panel">
     <div class="blk">
-      <h2>Egység</h2>
+      <h2 data-t="unit"></h2>
       <div class="seg" id="unitSeg"></div>
-      <div class="sub" style="font-size:11px">Egy chart = egy egység (a különböző egységeket nem keverjük egy tengelyen).</div>
+      <div class="sub" style="font-size:11px" data-t="unitNote"></div>
     </div>
     <div class="blk">
-      <h2>Időtáv</h2>
+      <h2 data-t="range"></h2>
       <div class="seg" id="rangeSeg">
-        <button data-r="4">1 hó</button>
-        <button data-r="13">3 hó</button>
-        <button data-r="26">6 hó</button>
-        <button data-r="39">9 hó</button>
-        <button data-r="52" class="active">12 hó</button>
-        <button data-r="104">2 év</button>
-        <button data-r="260">5 év</button>
-        <button data-r="0">Mind</button>
+        <button data-r="4"></button>
+        <button data-r="13"></button>
+        <button data-r="26"></button>
+        <button data-r="39"></button>
+        <button data-r="52" class="active"></button>
+        <button data-r="104"></button>
+        <button data-r="260"></button>
+        <button data-r="0"></button>
       </div>
       <div class="sub" style="font-size:11px" id="rangeNote"></div>
     </div>
     <div class="blk">
-      <h2 style="display:flex;justify-content:space-between">Noteringek
-        <span style="cursor:pointer;color:var(--accent);text-transform:none;letter-spacing:0" id="clearAll">törlés</span>
+      <h2 style="display:flex;justify-content:space-between"><span data-t="quotes"></span>
+        <span style="cursor:pointer;color:var(--accent);text-transform:none;letter-spacing:0" id="clearAll" data-t="clear"></span>
       </h2>
       <div id="groups"></div>
     </div>
@@ -135,8 +149,8 @@
   <main>
     <div class="chartbox">
       <div class="chart-head">
-        <span class="t">Ár alakulása</span>
-        <span class="u" id="chUnit">EUR/100</span>
+        <span class="t" data-t="trend"></span>
+        <span class="u" id="chUnit"></span>
         <span class="rng" id="chRange"></span>
       </div>
       <div id="chart"></div>
@@ -145,18 +159,185 @@
   </main>
 </div>
 <div class="tip" id="tip"></div>
-<div class="foot">Forrás: pluimveebeurs.com (heti noteringok) · export futott: <span id="genat">—</span> · legfrissebb adatpont: <span id="lastpoint">—</span> · auto-frissül naponta 09:00-kor · Cloudus × Turing × Humboldt</div>
+<div class="foot"><span data-t="sources"></span> · <span data-t="exported"></span> <span id="genat">—</span> · <span data-t="latest"></span> <span id="lastpoint">—</span> · <span data-t="auto"></span> · Cloudus × Turing × Humboldt</div>
 
 <script>
 const PALETTE=["#F25623","#19c37d","#3b9dff","#ffb020","#ff5470","#9b6bff","#16c8c8","#e8e85a",
   "#ff8a3d","#5ad1a0","#d05ce3","#62b6ff","#7ee787","#f78fb3","#b0bec5"];
-const CAT_DESC={
-  kelteto:"Keltető tojás (broedei) — amit kiköltetnek, abból lesz napos csibe. Ez a fő nézet.",
-  ipari:"Ipari/feldolgozói tojás — ömlesztve az élelmiszeriparnak (folyékony tojás, tojáspor). Ár €/kg-ban.",
-  etkezesi:"Étkezési/fogyasztói tojás — a boltban héjasan kapható tojás noteringjai.",
-  napos_csibe:"Napos csibe (lengyel piac) — eredeti PLN/db ár, napi ECB árfolyammal EUR/db-re átváltva. Aktuális héttől gyűlik (historikus archív nincs).",
-  broiler:"Broiler — EU-szintű heti vágott test (65%) eladási ár, EUR/100kg (forrás: agridata.ec.europa.eu)."
+// ───────────── NYELVEK (HU · RO · EN) ─────────────
+// A szakszavak forrása a hatályos EU-joganyag három nyelvi változata:
+//   (EU) 2023/2465 — tojás forgalmazási előírásai („Alternatív tartásban termelt tojás” ·
+//     „Ouă de găini crescute în hale la sol” · „Barn eggs”; XL/L/M/S tömegosztályok)
+//   617/2008/EK   — „keltetőtojás” · „ouă pentru incubație” · „eggs for hatching”; „naposcsibe”
+//   (EU) 2017/1185 — „65 %-os csirke” · „pui 65 %” · „65 % chickens”
+// FIGYELEM: az EU-jogban az „ipari tojás / ouă industriale / industrial eggs” emberi
+// fogyasztásra ALKALMATLAN tojás. Az itteni „ipari” kategória élelmiszeripari
+// feldolgozásra szánt tojás, ezért egyik nyelven sem fordítjuk így.
+// Ketreces tojás (3-as tartási kód) forrás szerint: „Weser Ems”, „Weser Ems Verarbeitungswaren”
+// (deu-eier.de heti jelentés: Haltungsform 3) és „NOP 2.0” (pluimveebeurs.com: kooieieren).
+const nf=(n,loc)=>new Intl.NumberFormat(loc).format(n);
+const roN=(n,one,many)=>n===1?`1 ${one}`:`${nf(n,"ro-RO")} ${new Intl.PluralRules("ro").select(n)==="other"?"de ":""}${many}`;
+const enN=(n,one,many)=>`${nf(n,"en-GB")} ${n===1?one:many}`;
+const L={
+hu:{ locale:"hu-HU", title:"Heti tojásár", loading:"Betöltés…",
+  loadErr:"❌ Az adatok nem tölthetők be. Próbáld újra később.",
+  mock:"Mintaadat van betöltve, nem valós ár.",
+  unit:"Egység", unitNote:"Egy grafikonon egyféle egység szerepel, a különböző egységeket nem keverjük.",
+  range:"Időtáv", ranges:{4:"1 hó",13:"3 hó",26:"6 hó",39:"9 hó",52:"12 hó",104:"2 év",260:"5 év",0:"Mind"},
+  quotes:"Árjegyzések", clear:"kijelölés törlése", trend:"Az ár alakulása", units:"egységek", original:"eredeti név", langs:"Nyelv",
+  sources:"Források: pluimveebeurs.com (tojás) · cenyrolnicze.pl (naposcsibe) · Európai Bizottság, agridata.ec.europa.eu (brojler) · EKB (PLN/EUR árfolyam)",
+  exported:"utolsó adatfrissítés:", latest:"legfrissebb adatpont:", auto:"naponta 9:00-kor frissül (romániai idő)",
+  noData:"Ehhez a kategóriához még nincs adat.", pick:"Válassz legalább egy árjegyzést a listából.",
+  nSeries:n=>`<b>${n}</b> árjegyzés`, nWeeks:n=>`<b>${n}</b> hét`, plainWeeks:n=>`${n} hét`,
+  needWeeks:(a,b)=>`Ehhez ${a} hét adat kellene, egyelőre ${b} hét van.`,
+  rangeNote:n=>`A halvány időtávokhoz még nincs elég adat: eddig ${n} hét gyűlt össze.`,
+  stale:n=>`${n} árjegyzés elavult`, threshold:n=>`alapküszöb: ${n} nap`, more:n=>`+${n} további`,
+  staleAge:n=>`${n} napos adat`, staleDelivery:n=>`${n} napja nem érkezett adat`,
+  week:(y,w)=>`${y}/${w}. hét`, axisWeek:(w,y)=>y?`’${y}/${w}.`:`${w}. hét`, axisPx:[48,52],
+  unitNames:{"EUR/db":"EUR/db","EUR/100":"EUR/100 db","EUR/kg":"EUR/kg","EUR/100kg":"EUR/100 kg"},
+  colors:{wit:"fehér",bruin:"barna"},
+  cats:{kelteto:"Keltetőtojás",ipari:"Feldolgozóipari tojás",etkezesi:"Étkezési tojás",napos_csibe:"Naposcsibe",broiler:"Brojler",all:"Összes"},
+  desc:{
+    kelteto:"Keltetőtojás: ebből kel ki a naposcsibe.",
+    ipari:"Élelmiszeripari feldolgozásra szánt tojás (tojáslé, tojáspor alapanyaga). Az ár EUR/kg-ban értendő.",
+    etkezesi:"Étkezési tojás: héjas, friss fogyasztásra szánt tojás nagykereskedelmi árjegyzései.",
+    napos_csibe:"Naposcsibe a lengyel piacon. Az eredeti PLN/db árat az EKB napi árfolyamán váltjuk át EUR/db-ra. A megjelenített adatsor 2026 júniusában kezdődik.",
+    broiler:"Brojler: az A. osztályú egész csirke („65 %-os csirke”) heti uniós nagykereskedelmi átlagára, EUR/100 kg."},
+  names:{
+    broedeiprijs_vrije_markt:"Keltetőtojás, szabadpiaci ár (NL)",
+    broederijnotering_lto_nop_nvp:"Keltetőtojás-irányár, LTO/NOP és NVP (NL)",
+    nop_richtprijs_industrie:"NOP 2.0 irányár, feldolgozásra szánt ketreces tojás (NL)",
+    rungis_paris_industrie:"Rungis–Párizs, feldolgozóipari tojás (FR)",
+    weser_ems_verarbeitung:"Weser-Ems, feldolgozásra szánt ketreces tojás (DE)",
+    weser_ems_verarbeitung_boden:"Weser-Ems, feldolgozásra szánt, alternatív tartásban termelt tojás (DE)",
+    barneveldse:"Barneveldi tojásárjegyzés (NL)",
+    weser_ems_boden:"Weser-Ems, alternatív tartásban termelt tojás (DE)",
+    weser_ems_konv:"Weser-Ems, ketreces tojás (DE)",
+    rungis:"Rungis–Párizs (FR)",
+    kruisem:"Kruisemi kereskedelmi árjegyzés (BE)",
+    eu_whole_broiler_65:"Egész csirke, „65 %-os” (EU)"} },
+ro:{ locale:"ro-RO", title:"Prețuri săptămânale la ouă", loading:"Se încarcă…",
+  loadErr:"❌ Datele nu pot fi încărcate. Încercați din nou mai târziu.",
+  mock:"Sunt încărcate date demonstrative, nu prețuri reale.",
+  unit:"Unitate", unitNote:"Un grafic folosește o singură unitate de măsură; unitățile diferite nu se amestecă.",
+  range:"Perioadă", ranges:{4:"1 lună",13:"3 luni",26:"6 luni",39:"9 luni",52:"12 luni",104:"2 ani",260:"5 ani",0:"Tot"},
+  quotes:"Cotații", clear:"deselectare", trend:"Evoluția prețului", units:"unități", original:"denumirea originală", langs:"Limba",
+  sources:"Surse: pluimveebeurs.com (ouă) · cenyrolnicze.pl (pui de o zi) · Comisia Europeană, agridata.ec.europa.eu (pui broiler) · BCE (curs PLN/EUR)",
+  exported:"ultima actualizare a datelor:", latest:"cea mai recentă observație:", auto:"actualizare zilnică la ora 9:00 (ora României)",
+  noData:"Nu există încă date pentru această categorie.", pick:"Selectați cel puțin o cotație din listă.",
+  nSeries:n=>n===1?`<b>1</b> cotație`:roN(n,"","cotații").replace(/^\S+/,"<b>$&</b>"),
+  nWeeks:n=>roN(n,"săptămână","săptămâni").replace(/^\S+/,"<b>$&</b>"), plainWeeks:n=>roN(n,"săptămână","săptămâni"),
+  needWeeks:(a,b)=>`Sunt necesare date pentru ${roN(a,"săptămână","săptămâni")}; deocamdată există pentru ${roN(b,"săptămână","săptămâni")}.`,
+  rangeNote:n=>`Pentru perioadele afișate estompat nu există încă suficiente date. Sunt disponibile date pentru ${roN(n,"săptămână","săptămâni")}.`,
+  stale:n=>n===1?"1 cotație neactualizată":`${roN(n,"","cotații")} neactualizate`, threshold:n=>`prag implicit: ${roN(n,"zi","zile")}`, more:n=>`+${n} în plus`,
+  staleAge:n=>`date vechi de ${roN(n,"zi","zile")}`, staleDelivery:n=>`fără date noi de ${roN(n,"zi","zile")}`,
+  week:(y,w)=>`S${w}/${y}`, axisWeek:(w,y)=>y?`S${w}/’${y}`:`S${w}`, axisPx:[38,54],
+  unitNames:{"EUR/db":"EUR/buc.","EUR/100":"EUR/100 buc.","EUR/kg":"EUR/kg","EUR/100kg":"EUR/100 kg"},
+  colors:{wit:"albe",bruin:"maro"},
+  cats:{kelteto:"Ouă pentru incubație",ipari:"Ouă pentru prelucrare",etkezesi:"Ouă de consum",napos_csibe:"Pui de o zi",broiler:"Pui broiler",all:"Toate"},
+  desc:{
+    kelteto:"Ouă pentru incubație: din ele eclozează puii de o zi.",
+    ipari:"Ouă destinate prelucrării în industria alimentară (materie primă pentru ouă lichide și praf de ouă). Preț în EUR/kg.",
+    etkezesi:"Ouă de consum: cotații angro pentru ouă în coajă, destinate consumului în stare proaspătă.",
+    napos_csibe:"Pui de o zi pe piața din Polonia. Prețul original în PLN/buc. este convertit în EUR/buc. la cursul zilnic al BCE. Seria afișată începe în iunie 2026.",
+    broiler:"Pui broiler: prețul mediu săptămânal cu ridicata în UE pentru pui întregi din categoria A („pui 65 %”), în EUR/100 kg."},
+  names:{
+    broedeiprijs_vrije_markt:"Ouă pentru incubație, preț pe piața liberă (NL)",
+    broederijnotering_lto_nop_nvp:"Ouă pentru incubație, preț orientativ LTO/NOP și NVP (NL)",
+    nop_richtprijs_industrie:"Preț orientativ NOP 2.0, ouă de găini crescute în cuști, pentru prelucrare (NL)",
+    rungis_paris_industrie:"Rungis–Paris, ouă pentru prelucrare (FR)",
+    weser_ems_verarbeitung:"Weser-Ems, ouă de găini crescute în cuști, pentru prelucrare (DE)",
+    weser_ems_verarbeitung_boden:"Weser-Ems, ouă de găini crescute în hale la sol, pentru prelucrare (DE)",
+    barneveldse:"Cotația Barneveld pentru ouă (NL)",
+    weser_ems_boden:"Weser-Ems, ouă de găini crescute în hale la sol (DE)",
+    weser_ems_konv:"Weser-Ems, ouă de găini crescute în cuști (DE)",
+    rungis:"Rungis–Paris (FR)",
+    kruisem:"Cotația comercială de la Kruisem (BE)",
+    eu_whole_broiler_65:"Pui întreg, „65 %” (UE)"} },
+en:{ locale:"en-GB", title:"Weekly Egg Price", loading:"Loading…",
+  loadErr:"❌ The data could not be loaded. Please try again later.",
+  mock:"Sample data is loaded; these are not real prices.",
+  unit:"Unit", unitNote:"Each chart uses a single unit; different units are never mixed.",
+  range:"Period", ranges:{4:"1 mo",13:"3 mo",26:"6 mo",39:"9 mo",52:"12 mo",104:"2 yr",260:"5 yr",0:"All"},
+  quotes:"Quotations", clear:"clear", trend:"Price trend", units:"units", original:"original name", langs:"Language",
+  sources:"Sources: pluimveebeurs.com (eggs) · cenyrolnicze.pl (day-old chicks) · European Commission, agridata.ec.europa.eu (broilers) · ECB (PLN/EUR rate)",
+  exported:"data last updated:", latest:"latest data point:", auto:"updated daily at 9:00 (Romanian time)",
+  noData:"No data for this category yet.", pick:"Select at least one quotation from the list.",
+  nSeries:n=>`<b>${n}</b> ${n===1?"quotation":"quotations"}`, nWeeks:n=>`<b>${n}</b> ${n===1?"week":"weeks"}`, plainWeeks:n=>enN(n,"week","weeks"),
+  needWeeks:(a,b)=>`This needs ${enN(a,"week","weeks")} of data; ${b} available so far.`,
+  rangeNote:n=>`Not enough data yet for the dimmed periods: ${enN(n,"week","weeks")} collected so far.`,
+  stale:n=>`${enN(n,"quotation","quotations")} out of date`, threshold:n=>`default threshold: ${enN(n,"day","days")}`, more:n=>`+${n} more`,
+  staleAge:n=>`data ${enN(n,"day","days")} old`, staleDelivery:n=>`no new data for ${enN(n,"day","days")}`,
+  week:(y,w)=>`W${w} ${y}`, axisWeek:(w,y)=>y?`W${w} ’${y}`:`W${w}`, axisPx:[38,54],
+  unitNames:{"EUR/db":"EUR/pc","EUR/100":"EUR/100 pcs","EUR/kg":"EUR/kg","EUR/100kg":"EUR/100 kg"},
+  colors:{wit:"white",bruin:"brown"},
+  cats:{kelteto:"Hatching eggs",ipari:"Eggs for processing",etkezesi:"Table eggs",napos_csibe:"Day-old chicks",broiler:"Broilers",all:"All"},
+  desc:{
+    kelteto:"Hatching eggs: the eggs day-old chicks are hatched from.",
+    ipari:"Eggs for processing by the food industry (raw material for liquid egg and egg powder). Price in EUR/kg.",
+    etkezesi:"Table eggs: wholesale quotations for shell eggs sold for fresh consumption.",
+    napos_csibe:"Day-old chicks on the Polish market. The original PLN/pc price is converted to EUR/pc at the daily ECB rate. The displayed series starts in June 2026.",
+    broiler:"Broilers: weekly EU average wholesale price for whole Class A chickens (“65 % chickens”), in EUR/100 kg."},
+  names:{
+    broedeiprijs_vrije_markt:"Hatching eggs, free-market price (NL)",
+    broederijnotering_lto_nop_nvp:"Hatching egg guide price, LTO/NOP and NVP (NL)",
+    nop_richtprijs_industrie:"NOP 2.0 guide price, cage eggs for processing (NL)",
+    rungis_paris_industrie:"Rungis–Paris, eggs for processing (FR)",
+    weser_ems_verarbeitung:"Weser-Ems, cage eggs for processing (DE)",
+    weser_ems_verarbeitung_boden:"Weser-Ems, barn eggs for processing (DE)",
+    barneveldse:"Barneveld egg quotation (NL)",
+    weser_ems_boden:"Weser-Ems, barn eggs (DE)",
+    weser_ems_konv:"Weser-Ems, cage eggs (DE)",
+    rungis:"Rungis–Paris (FR)",
+    kruisem:"Kruisem trade quotation (BE)",
+    eu_whole_broiler_65:"Whole chicken, “65 %” (EU)"} }
 };
+let LOADERR=false;
+let LANG=(()=>{
+  let q=null,m=null;
+  try{ q=new URLSearchParams(location.search).get("lang"); }catch(e){}
+  try{ m=localStorage.getItem("tojasar-lang"); }catch(e){}   // beágyazva (Spot, privát mód) tiltva lehet
+  return [q,m].map(x=>(x||"").toLowerCase()).find(x=>Object.hasOwn(L,x)) || "hu";
+})();
+const T=()=>L[LANG];
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+// Ismeretlen kulcsnál (új forrás a scraperben) mindenhol az eredeti címke marad: a lap nem törik el.
+const catName=c=>T().cats[c.key]||c.label||c.key;
+const unitName=u=>T().unitNames[u]||u;
+const origText=s=>s.label.split("—")[0].trim();
+const seriesName=s=>T().names[s.key.split("__")[0]]||origText(s);
+function variantName(s){
+  const sz=!s.size?"":String(s.size).replace(/^kg_/,"");
+  return [/^\d+$/.test(sz)?`${sz} g`:sz, s.color?(T().colors[s.color]||s.color):""].filter(Boolean).join(", ");
+}
+const fullName=s=>{ const v=variantName(s); return seriesName(s)+(v?` — ${v}`:""); };
+function origEl(s){ const e=document.createElement("span"); e.className="orig";
+  if(origText(s)!==seriesName(s)){ e.textContent=origText(s); e.title=T().original; } return e; }
+const week=w=>/^\d{4}-W\d{2}$/.test(w)?T().week(w.slice(0,4),+w.slice(6)):w;
+const fmtDate=d=>{ const x=new Date(d); return isNaN(x)?d:x.toLocaleDateString(T().locale,{timeZone:"UTC",year:"numeric",month:"2-digit",day:"2-digit"}); };
+
+function applyStatic(){
+  document.documentElement.lang=LANG;
+  document.title=`${T().title} Dashboard`;
+  $("#ttl").textContent=T().title;
+  document.querySelectorAll("[data-t]").forEach(e=>{ if(e.id!=="sub"||!DATA) e.textContent=T()[e.id==="sub"&&LOADERR?"loadErr":e.dataset.t]; });
+  $("#rangeSeg").querySelectorAll("button").forEach(b=>{ b.textContent=T().ranges[b.dataset.r]; });
+  $("#langs").setAttribute("aria-label",T().langs);
+  $("#langs").querySelectorAll("button").forEach(b=>{ const on=b.dataset.lang===LANG;
+    b.classList.toggle("active",on); b.setAttribute("aria-pressed",on); });
+  if(DATA){ const gen=new Date(DATA.generated_at);
+    $("#genat").textContent=isNaN(gen)?(DATA.generated_at||"—"):gen.toLocaleString(T().locale,{dateStyle:"medium",timeStyle:"short"}); }
+}
+function setLang(l){
+  if(!Object.hasOwn(L,l)||l===LANG) return;
+  LANG=l;
+  try{ localStorage.setItem("tojasar-lang",l); }catch(e){}
+  // A címsort is átírjuk, különben egy ?lang=ro hivatkozás újratöltéskor felülírná a választást.
+  try{ const u=new URL(location.href); u.searchParams.set("lang",l); history.replaceState(null,"",u); }catch(e){}
+  $("#tip").style.display="none";
+  applyStatic();
+  if(DATA){ renderFreshness(DATA); buildTabs(); renderCategory(); }
+}
 const $=s=>document.querySelector(s);
 const ICONS={
   egg:'<path d="M12 2C8 2 4 8 4 14a8 8 0 0 0 16 0c0-6-4-12-8-12"/>',
@@ -168,20 +349,21 @@ const ICONS={
 const ico=(n,s=18)=>`<svg class="ic" style="width:${s}px;height:${s}px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[n]||''}</svg>`;
 let DATA=null, CATS=[], CAT=null, UNIT=null, RANGE=52, SEL=new Set(), EXPANDED=new Set(), colorMap={};
 
-const fmtPrice = n => n==null?'–':String(Math.round(n*10000)/10000);
+const num=(n,max=2)=>new Intl.NumberFormat(T().locale,{minimumFractionDigits:2,maximumFractionDigits:max}).format(n);
+const fmtPrice = n => n==null?'–':num(n,4);
+const fmtChange = n => (n>0?"+":"")+num(n);
 
 async function load(){
   let d;
   try{ const r=await fetch("data.json",{cache:"no-store"}); d=await r.json(); }
-  catch(e){ $("#sub").textContent="❌ data.json nem tölthető. Indítsd HTTP szerverrel (pl. python3 -m http.server a dashboard/ mappában)."; return; }
+  catch(e){ LOADERR=true; applyStatic(); return; }
   DATA=d;
   if(d._mock) $("#mockwarn").style.display="block";
   // backward-compat: v0.2 flat {series} -> single pseudo-category
-  CATS = d.categories || [{key:"all", label:"Összes", default_unit:d.default_unit||"EUR/100", series:d.series||[]}];
+  CATS = d.categories || [{key:"all", label:"", default_unit:d.default_unit||"EUR/100", series:d.series||[]}];
   // stable color assignment, fresh palette spread per category
   CATS.forEach(c => (c.series||[]).forEach((s,i)=> colorMap[s.key]=PALETTE[i%PALETTE.length]));
-  const gen=new Date(d.generated_at);
-  $("#genat").textContent=isNaN(gen)?(d.generated_at||"—"):gen.toLocaleString("hu-HU");
+  applyStatic();
   renderFreshness(d);
   buildTabs();
   buildRange();
@@ -196,7 +378,7 @@ function renderFreshness(d){
   const all=(d.categories||[]).flatMap(c=>c.series||[]);
   const newest=all.map(s=>s.updated_through).filter(Boolean).sort().pop();
   const el=$("#lastpoint");
-  if(el) el.textContent = newest ? new Date(newest).toLocaleDateString("hu-HU") : "—";
+  if(el) el.textContent = newest ? fmtDate(newest) : "—";
 
   const stale=(d.freshness&&d.freshness.series_stale)||[];
   if(!stale.length){ box.style.display="none"; return; }
@@ -204,16 +386,17 @@ function renderFreshness(d){
   // szallit, de egyre regebbi adatot. A ketto mas valaszt kér, ezert a savon is latszik.
   const nev=stale.slice(0,6).map(x=>{
     const ok = x.reason==="age"
-      ? `${x.days_since_update} napos adat`
-      : `${x.days_since_delivery ?? x.days_since_update} napja nem erkezett`;
-    return `${x.label||x.key} (${ok})`;
+      ? T().staleAge(x.days_since_update)
+      : T().staleDelivery(x.days_since_delivery ?? x.days_since_update);
+    const s=all.find(s=>s.key===x.key);
+    return `${s?fullName(s):(x.label||x.key)} (${ok})`;
   }).join(" · ");
-  const tobb=stale.length>6?` … +${stale.length-6} további`:"";
+  const tobb=stale.length>6?` … ${T().more(stale.length-6)}`:"";
   // A kuszob sorozatonkenti; a savon a TARTALEK-erteket mutatjuk. A mezo neve az
   // exportban `fallback_stale_after_days` — a korabbi `stale_after_days` olvasas
   // "undefined napnal regebbi" szoveget irt ki (a sav az egyetlen felulet, amit nezunk).
   const kuszob = (d.freshness && d.freshness.fallback_stale_after_days);
-  box.textContent=`⚠️ ${stale.length} sorozat elavult${kuszob?` (tartalék küszöb: ${kuszob} nap)`:""}: ${nev}${tobb}`;
+  box.textContent=`⚠️ ${T().stale(stale.length)}${kuszob?` (${T().threshold(kuszob)})`:""}: ${nev}${tobb}`;
   box.style.display="block";
 }
 
@@ -225,7 +408,7 @@ function buildTabs(){
   CATS.forEach(c=>{
     const b=document.createElement("button");
     const iconName = c.key==="kelteto"?"egg":c.key==="ipari"?"factory":c.key==="etkezesi"?"cart":c.key==="napos_csibe"?"bird":c.key==="broiler"?"drumstick":"egg";
-    b.innerHTML=`${ico(iconName,17)}<span>${c.label}</span><span class="ct">${(c.series||[]).length}</span>`;
+    b.innerHTML=`${ico(iconName,17)}<span>${esc(catName(c))}</span><span class="ct">${(c.series||[]).length}</span>`;
     b.onclick=()=>selectCategory(c.key);
     b.dataset.k=c.key;
     host.appendChild(b);
@@ -236,34 +419,42 @@ function selectCategory(key){
   CAT=key;
   const tip=$("#tip"); if(tip)tip.style.display="none";
   EXPANDED=new Set();
-  [...$("#tabs").children].forEach(b=>b.classList.toggle("active",b.dataset.k===key));
-  $("#tabdesc").textContent=CAT_DESC[key]||"";
   const c=curCat();
   const series=c.series||[];
-  const units=[...new Set(series.map(s=>s.unit))];
-  if(!series.length || !units.length){
-    UNIT=c.default_unit||"—";
-    $("#sub").innerHTML=`<b>${c.label}</b> — a scraper még nem szedte le ezt az adatot.`;
+  const units=catUnits();
+  UNIT = !units.length ? (c.default_unit||"—") : units.includes(c.default_unit) ? c.default_unit : units[0];
+  SEL=new Set();
+  if(units.length) defaultSelect();
+  renderCategory();
+}
+function catUnits(){ return [...new Set(catSeries().map(s=>s.unit))]; }
+
+// A kategória teljes kirajzolása az AKTUÁLIS állapotból. Nyelvváltáskor is ez fut, ezért
+// itt semmi nem nullázódik: a fül, az egység, az időtáv és a kijelölés megmarad.
+function renderCategory(){
+  const c=curCat(), series=catSeries(), units=catUnits(), name=esc(catName(c));
+  [...$("#tabs").children].forEach(b=>b.classList.toggle("active",b.dataset.k===c.key));
+  $("#tabdesc").textContent=T().desc[c.key]||"";
+  if(!units.length){
+    $("#sub").innerHTML=`<b>${name}</b> — ${T().noData}`;
     $("#unitSeg").innerHTML=""; $("#groups").innerHTML="";
-    $("#chUnit").textContent=UNIT;
-    $("#chart").innerHTML=`<div class="empty"><b>${c.label}</b><br>Ezt az adatot a scraper még nem szedte le.</div>`;
+    $("#chUnit").textContent=unitName(UNIT); $("#chRange").textContent="";
+    $("#chart").innerHTML=`<div class="empty"><b>${name}</b><br>${T().noData}</div>`;
     $("#cards").innerHTML="";
     return;
   }
-  UNIT = units.includes(c.default_unit) ? c.default_unit : units[0];
   const allw=[...new Set(series.flatMap(s=>s.points.map(p=>p.week)))].sort();
-  $("#sub").innerHTML=`<b>${c.label}</b> · <b>${series.length}</b> ársor · <b>${allw.length}</b> hét (${allw[0]} → ${allw[allw.length-1]}) · egységek: <b>${units.join(", ")}</b>`;
+  $("#sub").innerHTML=`<b>${name}</b> · ${T().nSeries(series.length)} · ${T().nWeeks(allw.length)} (${week(allw[0])} → ${week(allw[allw.length-1])}) · ${T().units}: <b>${units.map(unitName).join(", ")}</b>`;
   buildUnitSeg(units);
   renderControls();
-  defaultSelect();
   draw();
 }
 
 function buildUnitSeg(units){
   const seg=$("#unitSeg"); seg.innerHTML="";
   units.forEach(u=>{
-    const b=document.createElement("button"); b.textContent=u; if(u===UNIT)b.classList.add("active");
-    b.onclick=()=>{ UNIT=u; [...seg.children].forEach(c=>c.classList.toggle("active",c.textContent===u));
+    const b=document.createElement("button"); b.textContent=unitName(u); b.dataset.u=u; if(u===UNIT)b.classList.add("active");
+    b.onclick=()=>{ UNIT=u; [...seg.children].forEach(c=>c.classList.toggle("active",c.dataset.u===u));
       renderControls(); defaultSelect(); draw(); };
     seg.appendChild(b);
   });
@@ -285,12 +476,12 @@ function syncRangeButtons(availableWeeks){
     const need=+b.dataset.r;
     const dim = need>0 && availableWeeks>0 && availableWeeks<need;
     b.classList.toggle("dim",dim);
-    if(dim){ short++; b.title=`Ehhez ${need} hét kellene — egyelőre ${availableWeeks} hét adat van.`; }
+    if(dim){ short++; b.title=T().needWeeks(need,availableWeeks); }
     else b.removeAttribute("title");
   });
   const note=$("#rangeNote");
   if(note) note.textContent = short
-    ? `A halvány időtávokhoz még nincs elég adat — a gyűjtés ${availableWeeks} hete tart.`
+    ? T().rangeNote(availableWeeks)
     : "";
 }
 
@@ -305,12 +496,11 @@ function renderControls(){
     const g=document.createElement("div"); g.className="grp";
     const head=document.createElement("div"); head.className="gh";
     const cb=document.createElement("input"); cb.type="checkbox";
-    const title=arr[0].label.split("—")[0].trim();
     const opts=document.createElement("div"); opts.className="opts";
     cb.onchange=(e)=>{ e.stopPropagation(); arr.forEach(s=> cb.checked?SEL.add(s.key):SEL.delete(s.key)); renderControls(); draw(); };
     head.appendChild(cb);
     if(!multi){ const sw=document.createElement("span"); sw.className="sw"; sw.style.background=colorMap[arr[0].key]; head.appendChild(sw); }
-    const lab=document.createElement("span"); lab.textContent=title; lab.style.flex="1"; head.appendChild(lab);
+    const lab=document.createElement("span"); lab.style.flex="1"; lab.append(seriesName(arr[0]),origEl(arr[0])); head.appendChild(lab);
     if(multi){
       const cc=document.createElement("span"); cc.className="cc"; cc.textContent=arr.length; head.appendChild(cc);
       const caret=document.createElement("span"); caret.className="caret"; caret.textContent=EXPANDED.has(gk)?"▾":"▸"; head.appendChild(caret);
@@ -326,7 +516,7 @@ function renderControls(){
         i.onchange=()=>{ i.checked?SEL.add(s.key):SEL.delete(s.key); renderControls(); draw(); };
         const sw=document.createElement("span"); sw.className="sw"; sw.style.background=colorMap[s.key];
         const nm=document.createElement("span");
-        const sub=s.label.split("—")[1]; nm.textContent=sub?sub.trim():s.label;
+        nm.textContent=variantName(s)||fullName(s);
         o.append(i,sw,nm); opts.appendChild(o);
       });
       g.appendChild(opts);
@@ -356,16 +546,16 @@ $("#clearAll").onclick=()=>{ SEL=new Set(); renderControls(); draw(); };
 function draw(){
   const box=$("#chart"); const W=box.clientWidth||820, H=Math.min(384,Math.round(W*0.55));
   const m={l:54,r:18,t:14,b:42};
-  $("#chUnit").textContent=UNIT;
+  $("#chUnit").textContent=unitName(UNIT);
   const series=unitSeries().filter(s=>SEL.has(s.key));
   // Mennyi történet létezik EGYÁLTALÁN ebben a nézetben — ehhez halványítjuk azokat az
   // időtávokat, amelyekre még nem gyűlt össze elég hét (a scraper 2025-W22 óta gyűjt).
   syncRangeButtons(new Set(unitSeries().flatMap(s=>s.points.map(p=>p.week))).size);
   let weeks=[...new Set(series.flatMap(s=>s.points.map(p=>p.week)))].sort();
   if(RANGE>0) weeks=weeks.slice(-RANGE);
-  $("#chRange").textContent=weeks.length?`${weeks[0]} – ${weeks[weeks.length-1]} · ${weeks.length} hét`:"";
+  $("#chRange").textContent=weeks.length?`${week(weeks[0])} – ${week(weeks[weeks.length-1])} · ${T().plainWeeks(weeks.length)}`:"";
   if(!series.length||!weeks.length){
-    box.innerHTML=`<div class="empty">Válassz legalább egy noteringet a bal oldali listából.</div>`;
+    box.innerHTML=`<div class="empty">${T().pick}</div>`;
     $("#cards").innerHTML=""; return;
   }
   const wIdx=new Map(weeks.map((w,i)=>[w,i]));
@@ -379,15 +569,18 @@ function draw(){
   const ticks=5;
   for(let t=0;t<=ticks;t++){ const v=lo+(hi-lo)*t/ticks; const y=Y(v);
     svg+=`<line class="gridln" x1="${m.l}" y1="${y}" x2="${W-m.r}" y2="${y}"/>`;
-    svg+=`<text class="axis" x="${m.l-8}" y="${y+3}" text-anchor="end">${v.toFixed(2)}</text>`;
+    svg+=`<text class="axis" x="${m.l-8}" y="${y+3}" text-anchor="end">${num(v)}</text>`;
   }
   // X-tengely feliratok. HÁTULRÓL építjük: a legfrissebb hét mindig kikerül, és onnan
   // lépkedünk visszafelé egyenletes lépéssel — így két felirat sosem eshet egymásra.
   // (A régi `i%step===0 || i===weeks.length-1` az utolsót akkor is kirakta, ha az előző
   //  tick közvetlenül mellette volt: 52 hétnél a W49 és a W34 egymásra ült.)
-  const wkLabel=w=>w.replace("2026-","").replace("2025-","'25 ");
+  // Az évszám csak a legfrissebb évtől ELTÉRŐ hetekre kerül ki — így 2027-ben a 2026-os
+  // hetek maguktól évszámot kapnak (korábban két bedrótozott év volt itt).
+  const lastYear=weeks[weeks.length-1].slice(0,4);
+  const wkLabel=w=>T().axisWeek(+w.slice(6), w.slice(0,4)===lastYear?"":w.slice(2,4));
   const plotW=W-m.l-m.r;
-  const labelPx=weeks.some(w=>w.startsWith("2025-"))?52:38;   // az "'25 W42" szélesebb
+  const labelPx=T().axisPx[weeks.some(w=>w.slice(0,4)!==lastYear)?1:0];   // az évszámos felirat szélesebb
   const maxLabels=Math.max(2,Math.floor(plotW/labelPx));
   const xstep=Math.max(1,Math.ceil((weeks.length-1)/Math.max(1,maxLabels-1)));
   for(let i=weeks.length-1;i>=0;i-=xstep){ const x=X(i);
@@ -415,16 +608,17 @@ function draw(){
       const xx=X(i); hl.setAttribute("x1",xx);hl.setAttribute("x2",xx);hl.style.opacity=1;
       const w=weeks[i];
       let rows="";
+      const multiQuote=new Set(series.map(s=>s.key.split("__")[0])).size>1;
       series.map(s=>({s,p:s.points.find(p=>p.week===w)})).filter(o=>o.p&&o.p.price!=null)
         .sort((a,b)=>b.p.price-a.p.price).forEach(({s,p})=>{
-          const ch=p.change==null?"":` <span style="color:${p.change>0?'var(--up)':p.change<0?'var(--down)':'var(--muted)'}">${p.change>0?'+':''}${p.change.toFixed(2)}</span>`;
-          rows+=`<div class="row"><span class="sw" style="background:${colorMap[s.key]}"></span><span class="nm">${(s.label.split("—")[1]||s.label).trim()}</span><span class="vl">${fmtPrice(p.price)}${ch}</span></div>`;
+          const ch=p.change==null?"":` <span style="color:${p.change>0?'var(--up)':p.change<0?'var(--down)':'var(--muted)'}">${fmtChange(p.change)}</span>`;
+          rows+=`<div class="row"><span class="sw" style="background:${colorMap[s.key]}"></span><span class="nm">${esc(multiQuote?fullName(s):(variantName(s)||fullName(s)))}</span><span class="vl">${fmtPrice(p.price)}${ch}</span></div>`;
         });
       const pt=series.map(s=>s.points.find(p=>p.week===w)).find(Boolean);
-      tip.innerHTML=`<div class="tw">${w}${pt&&pt.date?" · "+pt.date:""} · ${UNIT}</div>${rows}`;
+      tip.innerHTML=`<div class="tw">${week(w)}${pt&&pt.date?" · "+fmtDate(pt.date):""} · ${unitName(UNIT)}</div>${rows}`;
       tip.style.display="block";
       let tx=e.clientX+16, ty=e.clientY-10;
-      if(tx+220>innerWidth)tx=e.clientX-230; tip.style.left=tx+"px"; tip.style.top=Math.max(8,ty)+"px";
+      const tw=tip.offsetWidth; if(tx+tw+8>innerWidth)tx=Math.max(8,e.clientX-tw-14); tip.style.left=tx+"px"; tip.style.top=Math.max(8,ty)+"px";
     });
   },{passive:true});
   cap.addEventListener("mouseleave",()=>{ if(_raf){cancelAnimationFrame(_raf);_raf=0;} _svgRect=null; hl.style.opacity=0; tip.style.display="none"; });
@@ -440,13 +634,15 @@ function drawCards(series,lastWeek){
     const cls=p.change>0?"u":p.change<0?"d":"n";
     const arr=p.change>0?"▲":p.change<0?"▼":"—";
     const c=document.createElement("div"); c.className="card";
-    c.innerHTML=`<div class="nm"><span class="sw" style="background:${colorMap[s.key]}"></span>${s.label}</div>
-      <div class="pr">${fmtPrice(p.price)} <small>${UNIT}</small></div>
-      <div class="ch ${cls}">${arr} ${p.change==null?"–":(p.change>0?"+":"")+p.change.toFixed(2)} <span style="color:var(--muted)">· ${p.week}</span></div>`;
+    c.innerHTML=`<div class="nm"><span class="sw" style="background:${colorMap[s.key]}"></span><span>${esc(fullName(s))}<span class="orig">${esc(origText(s))}</span></span></div>
+      <div class="pr">${fmtPrice(p.price)} <small>${unitName(UNIT)}</small></div>
+      <div class="ch ${cls}">${arr} ${p.change==null?"–":fmtChange(p.change)} <span style="color:var(--muted)">· ${week(p.week)}</span></div>`;
     host.appendChild(c);
   });
 }
 let _resizeT; addEventListener("resize",()=>{ clearTimeout(_resizeT); _resizeT=setTimeout(()=>{ if(DATA&&catSeries().length)draw(); },120); });
+$("#langs").querySelectorAll("button").forEach(b=>{ b.onclick=()=>setLang(b.dataset.lang); });
+applyStatic();
 load();
 </script>
 </body>
